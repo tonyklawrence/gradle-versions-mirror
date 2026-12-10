@@ -15,8 +15,8 @@
   "checksum" : "31c7bd8a3e686009ab5c2860d263a2ddb67346daefcc51cdb4b72b4262e6b5a7",
   "wrapperChecksumUrl" : "https://services.gradle.org/distributions-snapshots/gradle-10.0.0-20261210005525+0000-wrapper.jar.sha256",
   "wrapperChecksum" : "eaca955dac4613e24b90454c452ad3472e2aaf2cbccc037f6663a53c4d0b428b",
+  "released" : false,
   "releasedOrActiveRc" : false,
   "publicationSlot" : "nightly",
-  "released" : false,
   "final" : false
 }
